@@ -1687,3 +1687,9 @@ button {
     animation-duration: 0.01ms !important;
   }
 }
+
+.site-footer .footer-bottom {
+  padding-top: 0;
+  justify-content: space-between;
+}
+
